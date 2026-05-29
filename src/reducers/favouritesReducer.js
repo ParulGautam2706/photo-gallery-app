@@ -6,8 +6,8 @@ export function favouritesReducer(state, action) {
 
   switch (action.type) {
 
-    case "TOGGLE_FAV":
 
+    case "TOGGLE_FAV":
       const exists = state.find(p => p.id === action.payload.id);
 
       let updated;
